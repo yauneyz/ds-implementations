@@ -1,0 +1,27 @@
+from random_forest import *
+
+# Question 2
+
+animals = np.loadtxt("animals.csv", delimiter=",")
+features = np.loadtxt("animal_features.csv",
+                      delimiter=",",
+                      dtype=str,
+                      comments=None)
+names = np.loadtxt("animal_names.csv", delimiter=",", dtype=str)
+
+# print(gini(animals))
+# print(info_gain(animals[:50], animals[50:], gini(animals)))
+# print(find_best_split(animals, features))
+
+tree = build_tree(animals[:80], features,random_subset=True)
+np.random.shuffle(animals)
+draw_tree(tree)
+
+# scores = []
+# for i in range(100):
+# tree = build_tree(animals[:80], features, random_subset=False)
+# scores.append(analyze_tree(animals[80:], tree))
+
+# print(sum(scores) / len(scores))
+
+# print(prob8())

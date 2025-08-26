@@ -1,0 +1,70 @@
+10/04/21 18:10
+
+NotADirectoryError while loading 'random_forest.py': _Students/_Students/ZacYauney/RandomForest
+
+-------------------------------------------------------------------------------
+
+10/04/21 18:11
+
+Problem 1 (5 points):
+ValueError: operands could not be broadcast together with shapes (15,7) (85,7) 
+
+Problem 2 (5 points):
+Score += 5
+
+Problem 3 (5 points):
+Score += 5
+
+Problems 4 & 5 (10 points):
+Score += 10
+
+Problem 6 (5 points):
+Score += 5
+
+Problem 7 (10 points):
+Score += 10
+
+Problem 8 (5 points):
+Score += 5
+
+Code Quality (5 points):
+Score += 5
+
+Total score: 45/50 = 90.0%
+
+Great job!
+
+-------------------------------------------------------------------------------
+
+10/19/21 00:33
+
+Problem 1 (5 points):
+Score += 5
+
+Problem 2 (5 points):
+Score += 5
+
+Problem 3 (5 points):
+Score += 5
+
+Problems 4 & 5 (10 points):
+Score += 10
+
+Problem 6 (5 points):
+Score += 5
+
+Problem 7 (10 points):
+Score += 10
+
+Problem 8 (5 points):
+Score += 5
+
+Code Quality (5 points):
+Score += 5
+
+Total score: 50/50 = 100.0%
+
+Excellent!
+
+-------------------------------------------------------------------------------
+
